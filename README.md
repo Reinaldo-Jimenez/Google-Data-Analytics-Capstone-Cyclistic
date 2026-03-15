@@ -3,25 +3,47 @@ Análisis estratégico de conversión de usuarios usando SQL y marcos de negocio
 
 ## Introduction
 
-This project analyzes data from the Chicago bike-sharing system (Cyclistic) to understand the differences between casual riders and annual members.
+Cyclistic is a bike-sharing program operating in the city of Chicago. The system provides a network of bicycles distributed across hundreds of stations throughout the city, allowing users to unlock a bike at one station and return it at another location within the service area.
 
-The goal of the analysis is to identify patterns in how both types of users behave and to generate insights that could help convert casual riders into annual members.
+The service offers multiple pricing options, including single rides, day passes, and annual memberships. As a result, Cyclistic users fall into two main categories: casual riders, who pay per trip or purchase day passes, and members, who subscribe through an annual membership.
 
-This project follows the Google Data Analytics framework:
+Annual members generate more stable and predictable revenue for the company. For this reason, Cyclistic's marketing team aims to increase the number of annual memberships by converting casual riders into members.
 
-Ask → Prepare → Process → Analyze → Share → Act
+Understanding how these two user groups interact with the bike-sharing system is essential for identifying opportunities to support this objective.
 
 ---
 
-## Ask
+## Business Objective
 
-### Business Problem
+Cyclistic's marketing team has been tasked with designing strategies to convert casual riders into annual members.
 
-Cyclistic wants to increase the number of annual memberships. To achieve this goal, the company needs to understand how casual riders and annual members use the bike-sharing service differently.
+To support this objective, the analysis focuses on answering three key questions:
 
-### Key Question
+1. How do casual riders and annual members differ in their use of Cyclistic bikes?
 
-How do casual riders and annual members differ in their use of Cyclistic bikes?
+2. Why might casual riders consider purchasing an annual membership?
+
+3. How could marketing strategies encourage casual riders to become annual members?
+
+To address these questions, this project analyzes historical trip data from the Cyclistic bike-sharing system.
+
+---
+
+## Key Analytical Questions
+
+To better understand user behavior and identify potential conversion opportunities, the analysis explores the following questions:
+
+* How does bike usage vary across months of the year?
+
+* How does usage differ between weekdays and weekends?
+
+* At what times of day is the service most frequently used?
+
+* What is the average ride duration for casual riders compared to members?
+
+* Which stations are used most frequently within the system?
+
+* Are there behavioral patterns among casual riders that resemble those of annual members?
 
 ---
 
